@@ -1,4 +1,4 @@
-# Mi-primer-repositorio #Inicializando variables y colocandoles un valor
+#Inicializando variables y colocandoles un valor
 nombre= "Margedys Aguirre Henao"
 edad= 16
 Estado= True
@@ -15,6 +15,5 @@ edad=input("¿Cual es tu edad? ")
 print("Bienvenido", nombre)
 print("Tu edad es", edad) 
 
-n= 5
-bn= f"hola {n} como estas"
-print(bn)
+
+
