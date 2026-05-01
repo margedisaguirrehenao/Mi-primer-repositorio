@@ -3,7 +3,7 @@
 de varias lineas'''
 
 #Definiendo variables
-nombre = "margedys"
+nombre = "margedys Aguirre Henao"
 edad = 16
 estado = True
 altura = 1.55
